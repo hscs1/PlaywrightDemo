@@ -91,13 +91,7 @@ test.describe('Learning Style Assessment - Question Management', () => {
     // Verify table headers are present
     await expect(page.getByRole('cell', { name: 'OPTIONS PREVIEW' })).toBeVisible();
     await expect(page.getByRole('cell', { name: 'LEARNING TYPES' })).toBeVisible();
-    //await expect(page.getByRole('columnheader', { name: 'ID' })).toBeVisible();
-    //await expect(page.getByRole('columnheader', { name: 'QUESTION TEXT' })).toBeVisible();
-    //await expect(page.getByRole('columnheader', { name: 'OPTIONS PREVIEW' })).toBeVisible();
-    //await expect(page.getByRole('columnheader', { name: 'LEARNING TYPES' })).toBeVisible();
-    //await expect(page.getByRole('columnheader', { name: 'CREATED' })).toBeVisible();
-    //await expect(page.getByRole('columnheader', { name: 'ACTIONS' })).toBeVisible();
-    
+   
     // Verify at least one question row is displayed
     const questionRows = page.locator('tbody tr');
     await expect(questionRows).toHaveCount(await questionRows.count());

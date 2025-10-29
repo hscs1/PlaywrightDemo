@@ -9,6 +9,11 @@
   "description": "",
   "devDependencies": {
     "@playwright/test": "^1.56.1",
+    "@types/mssql": "^9.1.8",
     "@types/node": "^24.9.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mssql": "^12.0.0"
   }
 }
